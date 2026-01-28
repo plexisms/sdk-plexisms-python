@@ -14,7 +14,7 @@ setup(
     url="https://github.com/plexisms/plexisms-python",
     project_urls={
         "Bug Tracker": "https://github.com/plexisms/plexisms-python/issues",
-        "Documentation": "https://docs.plexisms.com",
+        "Documentation": "https://plexisms.com/developers",
     },
     license="MIT",
     classifiers=[

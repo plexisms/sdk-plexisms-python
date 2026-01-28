@@ -10,7 +10,6 @@ Install the package via pip:
 pip install plexisms
 ```
 
-*(Note: While in development, you can install directly from source: `pip install .` inside the package directory)*
 
 ## Usage
 
@@ -27,7 +26,7 @@ client = Client(api_key="your_api_key_here")
 
 # Option 2: Use environment variable 'PLEXISMS_API_KEY'
 # export PLEXISMS_API_KEY="your_api_key_here"
-client = Client()
+# client = Client()
 ```
 
 ### 2. Send an SMS
