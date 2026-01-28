@@ -34,9 +34,9 @@ client = Client(api_key="your_api_key_here")
 ```python
 try:
     response = client.messages.create(
-        to="+243970000000",
+        to="+243970000000", # Change the phone number
         body="Hello from Python! 🚀",
-        sender_id="MyApp"  # Optional
+        sender_id="MyApp"  # Your Name or Brand
     )
     print(f"SMS Sent! ID: {response['message_id']}")
     
